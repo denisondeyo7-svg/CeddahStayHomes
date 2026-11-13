@@ -1,4 +1,5 @@
 import { useState } from "react";
+
 function Navbar() {
 
     const[Open ,SetOpen]=useState(false);
@@ -6,8 +7,7 @@ function Navbar() {
         <header>
             <div className="header-content">
                 <div className="logo">
-                    <h2>Ceddah <br />
-                    <span className="logo-break">Stay Homes</span></h2>
+                    <h2 className="brandname">CEDDAH </h2>
                 </div>
                 <div className="links">
                     <a href="#home">Home</a>
@@ -23,11 +23,11 @@ function Navbar() {
                 {Open &&(
                     <div className="menu">
                         <i className="fas fa-xmark" onClick={()=>SetOpen(false)}></i>
-                        <a href="#home" onClick={()=>SetOpen(false)}>Home</a>
-                        <a href="#about" onClick={()=>SetOpen(false)}>About</a>
-                        <a href="#Testimonials" onClick={()=>SetOpen(false)}>Testimonials</a>
-                        <a href="#Contact" onClick={()=>SetOpen(false)}>Contact</a>
-                        <a href="">Tenants Page</a>
+                        <a href="#home" onClick={()=>SetOpen(false)}><i className="fas fa-house"></i>Home</a>
+                        <a href="#about" onClick={()=>SetOpen(false)}><i className="fa-regular fa-question-circle"></i>About</a>
+                        <a href="#Testimonials" onClick={()=>SetOpen(false)}><i className="fas fa-users"></i>Testimonials</a>
+                        <a href="#Contact" onClick={()=>SetOpen(false)}><i className="fas fa-phone"></i>Contact</a>
+                        <a href=""><i className="fas fa-user-graduate"></i> Tenants Page</a>
                     </div>
                 )}
 

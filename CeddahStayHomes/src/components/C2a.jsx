@@ -1,4 +1,4 @@
-
+import {Link} from 'react-router-dom'
 function C2a() {
     return (
         <>
@@ -9,7 +9,7 @@ function C2a() {
             <br />
             <div className="buttons">
                 <button id="getstarted">Get Started</button>
-                <button id="contact">Contact Us</button>
+                <Link to="/Contact"  id="contact">Contact Us</Link>
             </div>
             <br />
                 <small className="developer">Developed By <a href="https://denovatech.wuaze.com/">Denis</a></small>

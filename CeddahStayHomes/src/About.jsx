@@ -3,8 +3,9 @@ function About() {
     
 
     return (
-        <div className="about" id="about"><br />
+        <div id="about">
             <AboutComponent/>
+            
         </div>
     );
 }

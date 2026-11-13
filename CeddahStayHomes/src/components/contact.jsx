@@ -4,15 +4,17 @@ function Contactdetails() {
         <div className="contact">
             <br /><br /><br /><br />
             <h1>Need to <span className="den">Talk?</span></h1>
-
+<br />
             <div className="contact-wrapper">
                 <div className="contact-card1">
                     <h1>Find us through the following channels :</h1>
 
                     <div className="channels">
-                        <i className="fab fa-whatsapp"></i>
-                        <i className="fab fa-facebook"></i>
-                        <i className="fab fa-x-twitter"></i>
+                        <a href=""><i className="fab fa-whatsapp"></i>Whatsapp</a>
+                        <a href=""><i className="fab fa-facebook"></i>Facebook</a>
+                        <a href=""><i className="fab fa-x-twitter"></i>Twitter</a>
+                        <a href="sms:+254726534460"><i className="fas fa-message"></i>Send sms</a>
+                        <a href="sms:+254726534460"><i className="fas fa-phone"></i>Call</a>
                         
                     </div>
                 </div>

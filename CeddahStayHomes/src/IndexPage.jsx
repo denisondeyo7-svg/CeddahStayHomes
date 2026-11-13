@@ -1,5 +1,5 @@
 
-import heroes from './assets/daytime.jpg'
+import heroes from './assets/night.jpg'
 
 
 import C2a from './components/C2a';

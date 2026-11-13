@@ -44,6 +44,8 @@ function Footer() {
             <br />
             <div className="subfooter">
                 <small>©Ceddah Stay Homes 2026 | All rights reserved</small>
+                <br />
+                <small>©Designed & Developed by <a href="https://denovatech.wuaze.com/">Denis</a></small>
             </div>
         </footer>
     );

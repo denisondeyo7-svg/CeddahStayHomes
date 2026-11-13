@@ -29,6 +29,7 @@ function AboutComponent() {
 
 
             </div>
+            <br /><br />
         </div>
     );
 }
