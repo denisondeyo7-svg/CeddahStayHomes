@@ -1,19 +1,22 @@
 import { useState } from "react";
-
+import {Link} from 'react-router-dom'
 function Navbar() {
 
     const[Open ,SetOpen]=useState(false);
     return (
         <header>
             <div className="header-content">
-                <div className="logo">
-                    <h2 className="brandname">CEDDAH </h2>
-                </div>
+                <a href="/"id="togglemenu">
+                    <div className="logo">
+                        <h2 className="brandname">CEDDAH </h2>
+                    </div>
+                </a>
                 <div className="links">
                     <a href="#home">Home</a>
                     <a href="#about">About</a>
                     <a href="#Testimonials">Testimonials</a>
                     <a href="#Contact">Contact</a>
+                    <Link to='/Login'>Tenants</Link>
                 </div>
                 <div className="menubtn">
                     <i className={Open ? "fas fa-xmark":"fas fa-bars"} onClick={()=>SetOpen(!Open)}></i>

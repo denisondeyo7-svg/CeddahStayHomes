@@ -7,6 +7,8 @@ import Contact from './Contact'
 import Contactpage from './Contactpage'
 import Footer from './Footer'
 
+import Login from './Tenants/Login'
+
 function Home() {
 
   return (
@@ -41,6 +43,14 @@ function App(){
           <>
             <Contactpage/>
             <Footer/>
+          </>
+        }/>
+
+        <Route path='/Login' element={
+
+          <>
+            <Login/>
+            
           </>
         }/>
       </Routes>

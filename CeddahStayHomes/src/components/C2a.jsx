@@ -7,6 +7,7 @@ function C2a() {
 
         
             <br />
+            
             <div className="buttons">
                 <button id="getstarted">Get Started</button>
                 <Link to="/Contact"  id="contact">Contact Us</Link>
