@@ -1,4 +1,5 @@
 import formimg from '../assets/daytime.jpg'
+import {Link} from 'react-router-dom'
 function LoginComponent() {
     return (
         <div className="form">
@@ -22,9 +23,9 @@ function LoginComponent() {
                         <label htmlFor="password">Password</label>
                     </div>
 
-                    <div className="links">
-                        <a href="">No account?</a>
-                        <a href="">Forgot password?</a>
+                    <div className="form-links">
+                        <Link to='/Register'>No account?</Link>
+                        <Link to="/PasswordReset">Forgot password?</Link>
                     </div>
 
                     <button id='loginbtn'>Login</button>

@@ -8,6 +8,10 @@ import Contactpage from './Contactpage'
 import Footer from './Footer'
 
 import Login from './Tenants/Login'
+import Register from './Tenants/Registration'
+import PasswordChange from './Tenants/PasswordChange'
+import Dashboard from './Tenants/Dashboard'
+
 
 function Home() {
 
@@ -50,6 +54,30 @@ function App(){
 
           <>
             <Login/>
+            
+          </>
+        }/>
+
+        <Route path='/Register' element={
+
+          <>
+            <Register/>
+            
+          </>
+        }/>
+
+        <Route path='/PasswordReset' element={
+
+          <>
+            <PasswordChange/>
+            
+          </>
+        }/>
+
+        <Route path='/Dashboard' element={
+
+          <>
+            <Dashboard/>
             
           </>
         }/>
