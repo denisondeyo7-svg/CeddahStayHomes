@@ -25,6 +25,7 @@ function Footer() {
 
                 <div className="footer-links">
                     <h2>Quick Links</h2>
+                    
                     <a href="#home">Home</a>
                     <a href="#about">About</a>
                     <a href="#Testimonials">Testimonials</a>

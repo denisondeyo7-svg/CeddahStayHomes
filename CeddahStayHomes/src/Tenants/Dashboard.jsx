@@ -1,5 +1,5 @@
 import FeedTop from "../components/FeedTop";
-import image from '../assets/morning.jpg'
+
 function Dashboard() {
     return (
         <div className="main">
@@ -12,14 +12,12 @@ function Dashboard() {
 
             
                 <div className="feed-content">
-
-                    <div className="welcome">
-                        <div className="welcomeimage">
-                            <img src={image} alt="" />
-                        </div>
-                        <div className="welcome-content">
-                            <h1>Welcome back Denis!</h1>
-                        <small>We are delighted to have you, for any issues and reports regarding our plot , please let us know. Nice stay at ceddah !</small>
+<br /><br />
+                    <div className="feed-content-container">
+                        
+                        <div className="welcome-card">
+                            <h2>Hello & Welcome back Denis !</h2>
+                            <p>We are delighted to have you, for any issues and reports regarding our plot , please let us know. Nice stay at ceddah.</p>
                         </div>
                     </div>
 

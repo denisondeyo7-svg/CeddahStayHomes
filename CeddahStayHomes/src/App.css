@@ -10,7 +10,8 @@ html{
   scroll-behavior: smooth;
 }
 header{
-  background: #1C1305;
+  background: #fff;
+  box-shadow: 0 0 5px #555;
   position: fixed;
   top: 0;
   width: 100%;
@@ -39,13 +40,13 @@ header{
 
 
 .header-content .logo h2{
-  color: #fad694;
+  padding: 10px;
+  color: #333;
+  font-weight: 550;
   font-family: serif;
 }
 
-.header-content .logo h2:hover{
-  color: #f0d29c;
-}
+
 
 .header-content .links{
   display: flex;
@@ -58,14 +59,16 @@ button{
 }
 
 .header-content .links a{
+  padding: 10px;
   font-size: 17px;
   font-weight: 550;
-  color: #fff;
+  color: #333;
   transition: .3s ease;
   cursor: pointer;
 }
 
 .header-content .links a:hover{
+  background: #1C1305;
   color: #fad694;
 }
 .menubtn {
@@ -73,32 +76,31 @@ button{
   padding: 12px;
   width: 2rem;
   font-size: 22px;
-  background: #fad694;
-  color: #000;
-  border: 1px solid #fad694;
+  background: #1C1305;
+  color: #fad694;
+  border: 1px solid transparent;
   transition: .3s ease;
 }
 
 .menubtn:hover{
-  border: 1px solid #fff;
-  background: #33333377;
-  color: #fff;
-  border: 1px solid #fad694;
+  border: 1px solid #1C1305;
+  background: transparent;
+  color: #222;
+
 
 }
 
 .menu{
   display: none !important;
   position: fixed;
-  z-index: 200;
-  top: 5rem;
+  top: 5.1rem;
   right: 0;
-  width: auto ;
+  width: 100% ;
   height: auto;
   background: #fff;
-  border: 1px solid #704C12;
   display: flex;
   flex-direction: column;
+  box-shadow:  0 0 5px #666;
 }
 
 .menu .fa-xmark{
@@ -111,11 +113,21 @@ button{
   align-items: center;
   justify-content: center;
   align-self: flex-start;
-
   color: #333;
   font-size: 22px;
 }
 
+#login{
+  width: 84%;
+  background: #1C1305;
+  display: flex;
+  align-items: center;
+  align-self: center;
+  justify-self: center;
+  justify-content: center;
+  border-radius: 5px;
+  color: #fff;
+}
 .menu .fa-xmark:hover{
   background: #704C12;
   color: #fff;
@@ -124,10 +136,11 @@ button{
   display: flex;
   align-items: center;
   text-decoration: none;
-  padding: 14px 20px;
+  padding: 10px 10px;
   color: #333;
   display: flex;
   align-self: flex-start;
+  margin: 12px;
 }
 
 .menu a:hover{
@@ -255,36 +268,66 @@ button{
   color: #fff;
 }
 
-.whatsapp{
+.chat{
   position: fixed;
   right: 22px;
   bottom: 25px;
   box-shadow:  0 0 2px  #222;
-  background: rgb(17, 170, 35);
+  background: #fad694;
   border-radius: 20px;
-  height: 3rem;
-  width: 3rem;
+  height: 2.5rem;
+  width: 2.5rem;
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 10px;
+  padding: 9px;
   z-index: 1000;
   
 
 }
 
-.whatsapp small{
-  padding: 10px;
-  
-  color: #fff;
+.chat i{
+  font-size: 22px;
+  color: #000;
 }
 
-.whatsapp i{
- 
-  color: #fff;
-  font-size: 39px;
-  
+.chat-box{
+  padding: 10px;
+  position: fixed;
+  background: #fff;
+  right: 1.4rem;
+  bottom: 5.5rem;
+  display: flex;
+  width: 13rem;
+  display: flex;
+  gap: 12px;
+  flex-direction: column;
+  align-items: self-start;
 }
+
+.channel{
+  width: 90%;
+  background: #33333342;
+  padding: 10px;
+  display: flex;
+  gap: 4px;
+  align-items: center;
+}
+
+.channel i{
+  color: #000;
+}
+
+.channel a{
+  cursor: pointer;
+  color: #000;
+  text-decoration: none;
+}
+.chat-box small{
+  padding: 10px;
+  color: #333;
+}
+
 
 .den{
   color: #704C12;
@@ -355,15 +398,14 @@ button{
   height: auto;
   flex-grow: 1;
   border-radius: 8px;
-  border-left: 5px solid #1C1305;
+  border-top: 5px solid #1C1305;
   box-shadow:  0 0 5px #999;
   background: #f4f4f4;
   transition: .3s ease;
 }
 
 .about-card:hover{
-  border-top: 6px solid #1C1305;
-  border-left: none;
+  transform: translateY(-4px);
 }
 
 .title-wrapper{
@@ -397,12 +439,33 @@ button{
   flex-direction: column;
   gap: 12px;
   align-items: center;
-  width: 100%;
+  width: 90%;
 }
 
+.explore{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+
+}
+
+.explore button{
+  padding: 15px;
+  background: #333;
+  color: #fff;
+  border-radius: 5px;
+  border: 1px solid #333;
+  font-size: 16px;
+  transition: .3s ease;
+}
+
+.explore button:hover{
+  background: transparent;
+  color: #333;
+}
 .testimonials-wrapper h2{
   color: #000;
-  margin: 12px;
   display: flex;
   align-self: flex-start;
 }
@@ -410,7 +473,7 @@ button{
 
 
 .testimonial-card-container{
-  width: 90%;
+  width: 100%;
   display: flex;
   overflow-x:auto;
   align-items: center;
@@ -673,12 +736,17 @@ form .input label{
 }
 
 .main .account{
+  position: relative;
+  top: 5rem;
   display: flex;
   flex-direction: column;
   align-items: center;
   width: 15%;
 }
 
+.account h1{
+  color: #000;
+}
 .feed{
   display: flex;
   flex-direction: column;
@@ -690,80 +758,92 @@ form .input label{
 .top{
   display: flex;
   align-items: center;
-  justify-content: center;
+  justify-content: space-between;
   gap: 12px;
   position: fixed;
   top: 0;
   height: 3rem;
   width: inherit;
-  background: #007bff;
+  background: #ffff;
+  box-shadow: 0 0 4px #888;
+  z-index: 1000;
 }
 
-.top a{
-  font-weight: 550;
-  color: #fff;
-  text-decoration: none;
-  font-size: 18px;
-  transition: .3s ease;
+.account-avatar{
+  padding: 10px;
+  border-radius: 50%;
+  background: #0000003f;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 2rem;
+  width: 2rem;
+
 }
 
-.top a:hover{
-  text-decoration: underline;
-  color: #664002;
+.account-avatar i{
+  
+  font-size: 20px;
+  color: #333;
 }
+
 
 
 .feed-content{
-  display: flex;
-  flex-direction: column;
-  width: 90%;
-  height: auto;
-}
-
-
-.welcome{
+  position: relative;
+  top: 3rem;
   display: flex;
   align-items: center;
-  padding: 10px;
-  gap: 15px;
+  flex-direction: column;
+  justify-content: center;
+  width: 100%;
+  height: auto;
+ 
+}
+
+
+.feed-content-container{
+  width: 90%;
   position: relative;
-  top: 4rem;
   display: flex;
-  flex-wrap: wrap;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+}
+
+
+.welcome-card{
+  border-left: 5px solid  #007bff;
+  display: flex;
+  flex-direction: column;
+  padding: 15px;
+  background: #fff;
+  border-radius: 5px;
+  box-shadow: 0 0 5px #999;
   width: 100%;
-}
-
-
-.welcomeimage{
-  flex-grow: 1;
-  width: 20rem;
-  height: 24rem;
-  border-radius: 8px;
-  overflow: hidden;
+  gap: 12px
 
 }
-
-.welcomeimage img{
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-
-.welcome-content{
-  flex-grow: 1;
-  width: 50%;
+.welcome-card p,
+.welcome-card h2{
+  color: #333;
 }
 .welcome h1{
   line-height: 100%;
   color: #333;
 }
 .news{
+  position: relative;
+  top: 6rem;
   display: flex;
   flex-direction: column;
   align-items: center;
   width: 15%;
 }
 
+.news h1{
+  color: #000;
+}
 footer{
   width: 100%;
   display: flex;
@@ -856,6 +936,12 @@ footer small{
   }
 }
 @media screen and  (max-width:768px) {
+  .account{
+    display: none;
+  }
+  .feed-content{
+    top: -1rem;
+  }
   .main{
     display: flex;
     flex-direction: column;

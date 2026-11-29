@@ -23,18 +23,22 @@ function Navbar() {
 
                     
                 </div>
-                {Open &&(
-                    <div className="menu">
-                        <i className="fas fa-xmark" onClick={()=>SetOpen(false)}></i>
-                        <a href="#home" onClick={()=>SetOpen(false)}><i className="fas fa-house"></i>Home</a>
-                        <a href="#about" onClick={()=>SetOpen(false)}><i className="fa-regular fa-question-circle"></i>About</a>
-                        <a href="#Testimonials" onClick={()=>SetOpen(false)}><i className="fas fa-users"></i>Testimonials</a>
-                        <a href="#Contact" onClick={()=>SetOpen(false)}><i className="fas fa-phone"></i>Contact</a>
-                        <a href=""><i className="fas fa-user-graduate"></i> Tenants Page</a>
-                    </div>
-                )}
+                
 
             </div>
+
+            {Open &&(
+                <div className="menu">
+                    <i className="fas fa-xmark" onClick={()=>SetOpen(false)}></i>
+                    <a href="#home" onClick={()=>SetOpen(false)}><i className="fas fa-house"></i>Home</a>
+                    <a href="#about" onClick={()=>SetOpen(false)}><i className="fa-regular fa-question-circle"></i>About</a>
+                    <a href="#Testimonials" onClick={()=>SetOpen(false)}><i className="fas fa-users"></i>Testimonials</a>
+                    <a href="#Contact" onClick={()=>SetOpen(false)}><i className="fas fa-phone"></i>Contact</a>
+                    <br />
+                    <a href="/Dashboard"id="login"><i className="fas fa-users"></i>  Tenant's Page</a>
+                    <br />
+                </div>
+            )}
         </header>
     );
 }

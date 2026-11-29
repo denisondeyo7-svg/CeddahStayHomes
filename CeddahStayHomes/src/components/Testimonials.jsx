@@ -13,8 +13,11 @@ function Testimonials() {
             <br /><br /><br /><br />
             <h1>Testim<span className="den">onials</span></h1>
 
-            <div className="testimonials-wrapper">
-                <h2>People Who Trust Us</h2>
+            <div className="testimonials-wrapper"><br />
+                <div className="explore">
+                    <h2>People Who Trust Us</h2>
+                    <button>Explore Testimonials <i className='fas fa-arrow-right'></i></button>
+                </div>
 
                 <div className="testimonial-card-container">
                     {Testimonies.map((testimony)=>(
