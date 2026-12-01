@@ -1,6 +1,7 @@
 import {BrowserRouter , Routes , Route} from 'react-router-dom'
 import './App.css'
 import IndexPage from './IndexPage'
+import Indexrooms from './components/Indexrooms'
 import About from './About'
 import Testimonies from './Testimonies'
 import Contact from './Contact'
@@ -18,6 +19,8 @@ function Home() {
   return (
     <>
       <IndexPage/>
+      <Indexrooms/>
+      <br /><br /><br />
       <About/>
       <Testimonies/>
       <Contact/>

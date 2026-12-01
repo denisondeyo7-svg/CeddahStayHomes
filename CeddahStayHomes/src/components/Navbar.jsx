@@ -1,5 +1,6 @@
 import { useState } from "react";
 import {Link} from 'react-router-dom'
+import logo from '../assets/logo.png'
 function Navbar() {
 
     const[Open ,SetOpen]=useState(false);
@@ -8,7 +9,9 @@ function Navbar() {
             <div className="header-content">
                 <a href="/"id="togglemenu">
                     <div className="logo">
-                        <h2 className="brandname">CEDDAH </h2>
+                        
+                        <img src={logo} alt="Ceddah Stay Homes logo" />
+                        
                     </div>
                 </a>
                 <div className="links">
@@ -35,7 +38,7 @@ function Navbar() {
                     <a href="#Testimonials" onClick={()=>SetOpen(false)}><i className="fas fa-users"></i>Testimonials</a>
                     <a href="#Contact" onClick={()=>SetOpen(false)}><i className="fas fa-phone"></i>Contact</a>
                     <br />
-                    <a href="/Dashboard"id="login"><i className="fas fa-users"></i>  Tenant's Page</a>
+                    <Link to="/Dashboard"id="login"><i className="fas fa-users"></i>  Tenant's Page</Link>
                     <br />
                 </div>
             )}

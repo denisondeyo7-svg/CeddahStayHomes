@@ -10,7 +10,7 @@ function AboutComponent() {
 
     return (
         <div className="about" id="about">
-            <br /><br /><br />
+            <br /><br /><br /><br />
             <h1>About <span className="den">Us</span></h1>
 <br /><br />
             <div className="about-content-wrapper">

@@ -1,5 +1,5 @@
 import { useState } from "react";
-
+import {Link} from 'react-router-dom'
 
 function FeedTop() {
     const[Open ,SetOpen]=useState(false);
@@ -16,8 +16,8 @@ function FeedTop() {
                     <a href="">Gallery</a>
                 </div>
 
-                <div className="menubtn">
-                    <i className={Open ? "fas fa-xmark":"fas fa-bars"} onClick={()=>SetOpen(!Open)}></i>
+                <div className="menubtn"onClick={()=>SetOpen(!Open)}>
+                    <i className={Open ? "fas fa-xmark":"fas fa-bars"}></i>
 
                     
                 </div>
@@ -35,6 +35,8 @@ function FeedTop() {
                     <a href="">Rooms</a>
                     <a href="">News</a>
                     <a href="">Gallery</a>
+                    <a href="">Account</a>
+                    <Link to="/">Back to Home</Link>
                     
                 </div>
             )}

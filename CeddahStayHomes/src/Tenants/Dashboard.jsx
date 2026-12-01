@@ -2,6 +2,9 @@ import FeedTop from "../components/FeedTop";
 import img1 from '../assets/morning.jpg'
 import img2 from '../assets/night.jpg'
 import img3 from '../assets/daytime.jpg'
+import Stats from "../components/Stats";
+import Authorities from "../components/Authorities";
+import Rooms from "../components/Rooms";
 function Dashboard() {
     return (
         <div className="main">
@@ -26,9 +29,20 @@ function Dashboard() {
                             <img src={img1} alt="Images of ceddah" />
                             <img src={img2} alt="Images of ceddah" />
                             <img src={img3} alt="Images of ceddah" />
+
+
+
+                            <div className="content">
+                                <h1>Ceddah Stay Homes</h1>
+                            </div>
                         </div>
 
                         <br />
+                        <Stats/>
+                        <br />
+                        <Authorities/>
+                        <br /><br />
+                        <Rooms/>
 
                         
 

@@ -1,4 +1,4 @@
-
+import footerimg from './assets/logo.webp'
 
 function Footer() {
     return (
@@ -6,8 +6,9 @@ function Footer() {
             <br /><br /><br />
             <div className="mainfooter">
                 <div className="footer-links">
-                    <h2>Our story</h2>
-                    <small>What started as a simple space has evolved into a fully integrated residential environment. We believe that managing your home should be effortless , which is why we've paired this system to handle bookings, view vacancies and track payments.</small>
+                    <div className="footerlogo">
+                        <img src={footerimg} alt="Ceddah Logo" />
+                    </div>
                 </div>
                 <div className="footer-links">
                     <h2>Mission</h2>
