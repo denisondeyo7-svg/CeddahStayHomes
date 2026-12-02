@@ -4,6 +4,7 @@ import IndexPage from './IndexPage'
 import Indexrooms from './components/Indexrooms'
 import About from './About'
 import Testimonies from './Testimonies'
+import Faqs from './components/Faqs'
 import Contact from './Contact'
 import Contactpage from './Contactpage'
 import Footer from './Footer'
@@ -23,6 +24,7 @@ function Home() {
       <br /><br /><br />
       <About/>
       <Testimonies/>
+      <Faqs/>
       <Contact/>
       <Footer/>
     </>
