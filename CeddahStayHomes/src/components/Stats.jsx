@@ -37,9 +37,9 @@ function Stats() {
                     <div className="stats-card"key={stat.number}>
                         <div className="topbar">
                             <i className={stat.i}></i>
-                            <p>{stat.no}</p>
+                            <p>{stat.title}</p>
                         </div>
-                        <p className="card-title">{stat.title}</p>
+                        <p className="card-title">{stat.no}</p>
                     </div>
                 ))}
             </div>

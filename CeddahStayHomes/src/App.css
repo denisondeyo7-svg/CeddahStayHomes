@@ -198,6 +198,7 @@ button{
   height: 100%;
   background: linear-gradient(180deg,#d8b0712d, #1a191948);
 }
+.animate,
 .developer,
 .heros-headlines{
   color: #fff;
@@ -205,6 +206,7 @@ button{
   animation: fade 1s ease ;
   animation-delay: 1.2s;
 }
+
 
 .heros-headlines1{
   color: #fff;
@@ -790,29 +792,55 @@ form .input label{
 }
 
 .main{
-  height: auto;
+  height: 100%;
   display: flex;
-  
-}
-
-.main .account{
-  position: relative;
-  top: 5rem;
-  display: flex;
-  flex-direction: column;
   align-items: center;
-  width: 15%;
+}
+.profile{
+  
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
 }
 
-.account h1{
-  color: #000;
+.profile-box{
+  width: 90%;
+  display: flex;
+  gap: 12px;
+  align-self: center;
+  justify-self: center;
+  flex-direction: column;
+  color: #666;
+}
+
+.profile-img{
+  width: 6rem;
+  height: 6rem;
+  border-radius: 50%;
+  overflow: hidden;
+}
+
+.profile-img img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+#update{
+  padding: 12px;
+  border: none;
+  background: #000;
+  font-size: 16px;
+  border-radius: 8px;
 }
 .feed{
   display: flex;
   flex-direction: column;
   align-items: center;
-  width: 70%;
-  height: 100vh;
+  width: 100%;
+  height: auto;
 }
 
 .top{
@@ -863,7 +891,7 @@ form .input label{
 
 
 .feed-content-container{
-  width: 90%;
+  width: 100%;
   position: relative;
   display: flex;
   align-items: center;
@@ -949,6 +977,7 @@ form .input label{
  
 }
 
+
 .stats-card{
   display: flex;
   flex-direction: column;
@@ -956,30 +985,11 @@ form .input label{
   flex-grow: 1;
   padding: 15px;
   width: 5rem;
-}
-
-.stats-card:nth-child(1){
-  border-top: 4px solid #1C1305;
-  background: #0000004f;
-  border-radius: 5px;
-}
-
-.stats-card:nth-child(2){
-  border-top: 4px solid #1C1305;
-  background: #ee9e0aa6;
-  border-radius: 5px;
-}
-
-.stats-card:nth-child(3){
-  border-top: 4px solid #1C1305;
-  background: #0649c54f;
-  border-radius: 5px;
-}
-
-.stats-card:last-child{
-  border-top: 4px solid #1C1305;
-  background: #df30194f;
-  border-radius: 5px;
+  box-shadow:  0 0 5px #999;
+  border-radius: 8px;
+  background: #fff;
+  justify-content: space-between;
+  border-top: 3px solid #704C12;
 }
 .topbar{
   width: 100%;
@@ -1015,6 +1025,99 @@ form .input label{
   justify-content: center;
 }
 
+.rooms{
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+
+  
+}
+
+.h2{
+  color: #000;
+}
+
+.rooms .den{
+  display: flex;
+  align-self: flex-start;
+  margin-left: 12rem;
+}
+
+.nav{
+  display: flex;
+  gap: 12px;
+}
+
+.nav a{
+  cursor: pointer;
+  color: #00f;
+}
+.all-rooms-wrapper{
+  display: flex;
+  width: 90%;
+  gap: 12px;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  
+}
+
+.rooms-card{
+  display: flex;
+  flex-direction: column;
+  height: 18rem;
+  padding: 15px;
+  background: #fff;
+  width: 18rem;
+}
+
+.rooms-card .p{
+  color: #000;
+  background: #fff;
+  border-bottom: 5px solid #704C12;
+  border-bottom-left-radius: 9px;
+  border-bottom-right-radius: 9px;
+  padding: 10px;
+  box-shadow: 0 0 5px #999;
+}
+
+
+.p h2{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  color: #000;
+}
+
+.rooms-card h2 small{
+  position: relative;
+  padding: 10px;
+  color: #f00f;
+  font-size: 16px;
+
+
+  
+}
+.room-image{
+  width: 100%;
+  height: auto;
+  box-shadow:  0 0 6px #999;
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+  overflow: hidden;
+}
+
+.room-image img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: .3s ease;
+}
+
+.room-image img:hover{
+  scale: 1.05;
+}
 .rooms button,
 .authority-container button{
   display: flex;
@@ -1037,7 +1140,7 @@ form .input label{
   padding: 15px;
   background: #fff;
   box-shadow: 0 0 10px #999;
-  border-radius: 6px;
+  border-radius: 10px;
   display: flex;
   align-items: center;
   gap: 22px;
@@ -1127,7 +1230,7 @@ form .input label{
 }
 .rooms-container{
   width: 90%;
-  background: #1C1305;
+  background: #704C12;
   border-radius: 10px;
   padding: 10px;
 }
@@ -1152,17 +1255,123 @@ form .input label{
 
 
 
-.news{
+
+.rent{
   position: relative;
-  top: 6rem;
+  top: 3rem;
+  width: 100%;
   display: flex;
   flex-direction: column;
+
   align-items: center;
-  width: 15%;
 }
 
-.news h1{
+.rent-wrapper{
+  width: 90%;
+  display: flex;
+  flex-direction: column;
+  border-radius: 10px;
+  padding: 10px;
+  background: #704C12;
+}
+
+.rent h2{
   color: #000;
+}
+.rent-wrapper h1{
+  color: #fff;
+  line-height: 110%;
+}
+
+.pay{
+  padding: 10px;
+  width: 90%;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px;
+}
+
+.rent-logo{
+  width: auto;
+  height: 7rem;
+  border-radius: 8px;
+  overflow: hidden;
+
+}
+
+.rent-logo img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+
+
+}
+
+.steps{
+  display: block;
+}
+
+.steps li{
+  color: #c5c2c2;
+}
+
+#paybtn{
+  padding: 10px;
+  background: #fff;
+  color: #000;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.news-component{
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  align-items: center;
+}
+
+.news-component #Explore{
+  display: flex;
+  align-self: flex-start;
+}
+.news-component h1{
+  color: #000;
+}
+
+.news-card-container{
+ width: 90%;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px;
+  align-items: center;
+}
+
+.news-card{
+  padding: 15px;
+  box-shadow:  0 0 6px #555;
+  border-radius: 8px;
+  width: 18rem;
+  flex-grow: 1;
+}
+
+.news-card p{
+  color: #000;
+}
+
+.avatar{
+  padding: 10px;
+  border-radius: 50%;
+  background: #555;
+  width: 2rem;
+  height: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 26px;
+
 }
 footer{
   width: 100%;
@@ -1268,9 +1477,11 @@ footer small{
   }
 }
 @media screen and  (max-width:768px) {
-  .account{
-    display: none;
+  .rooms-card{
+    height: 22rem;
+    width: 100%;
   }
+
   .feed-content{
     top: -1rem;
   }
@@ -1281,11 +1492,8 @@ footer small{
     
 
   }
-  .news{
-   display: none;
-  }
-  .news,
-  .account,
+  
+  
   .feed{
     width: 100%;
   }

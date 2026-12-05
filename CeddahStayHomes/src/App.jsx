@@ -13,7 +13,8 @@ import Login from './Tenants/Login'
 import Register from './Tenants/Registration'
 import PasswordChange from './Tenants/PasswordChange'
 import Dashboard from './Tenants/Dashboard'
-
+import Rent from './Tenants/Rent'
+import Rooms from './Tenants/Rooms'
 
 function Home() {
 
@@ -83,7 +84,26 @@ function App(){
 
           <>
             <Dashboard/>
-            
+           
+           
+          </>
+        }/>
+
+        <Route path='/Rent' element={
+
+          <>
+            <Rent/>
+           
+           
+          </>
+        }/>
+
+        <Route path='/Rooms' element={
+
+          <>
+            <Rooms/>
+           
+           
           </>
         }/>
       </Routes>

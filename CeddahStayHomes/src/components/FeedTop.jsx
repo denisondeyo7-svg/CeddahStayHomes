@@ -9,9 +9,9 @@ function FeedTop() {
                 
 
                 <div className="links">
-                    <a href="">Home</a>
-                    <a href="">Rent</a>
-                    <a href="">Rooms</a>
+                    <Link to="/Dashboard">Dashboard</Link>
+                    <Link to="/Rent">Rent</Link>
+                    <Link to="/Rooms">Rooms</Link>
                     <a href="">News</a>
                     <a href="">Gallery</a>
                 </div>
@@ -30,13 +30,13 @@ function FeedTop() {
 
             {Open &&(
                 <div className="menu">
-                    <a href="">Home</a>
-                    <a href="">Rent</a>
-                    <a href="">Rooms</a>
-                    <a href="">News</a>
-                    <a href="">Gallery</a>
-                    <a href="">Account</a>
-                    <Link to="/">Back to Home</Link>
+                    <Link to="/Dashboard"onClick={()=> SetOpen(false)}>Dashboard</Link>
+                    <Link to="/Rent" onClick={()=> SetOpen(false)}>Rent</Link>
+                    <Link to="/Rooms" onClick={()=> SetOpen(false)}>Rooms</Link>
+                    <a href="" onClick={()=> SetOpen(false)}>News</a>
+                    <a href="" onClick={()=> SetOpen(false)}>Gallery</a>
+                    <a href="" onClick={()=> SetOpen(false)}>Account</a>
+                    <Link to="/" onClick={()=> SetOpen(false)}>Back to Home</Link>
                     
                 </div>
             )}

@@ -5,12 +5,12 @@ import img3 from '../assets/daytime.jpg'
 import Stats from "../components/Stats";
 import Authorities from "../components/Authorities";
 import Rooms from "../components/Rooms";
+import Rentpay from "../components/Rentpay";
+import Footer from '../Footer.jsx'
 function Dashboard() {
     return (
         <div className="main">
-            <div className="account">
-                <h1>Profile</h1>
-            </div>
+            
 
             <div className="feed">
                 <FeedTop/>
@@ -19,7 +19,7 @@ function Dashboard() {
                 <div className="feed-content">
 <br /><br />
                     <div className="feed-content-container">
-                        
+                        <br />
                         <div className="welcome-card">
                             <h2>Hello & Welcome back Denis !</h2>
                             <p>We are delighted to have you, for any issues and reports regarding our plot , please let us know. Nice stay at ceddah.</p>
@@ -42,7 +42,10 @@ function Dashboard() {
                         <br />
                         <Authorities/>
                         <br /><br />
-                        <Rooms/>
+                        <Rooms/><br /><br />
+                        <Rentpay/>
+                        <br /><br />
+                        
 
                         
 
@@ -50,11 +53,11 @@ function Dashboard() {
 
 
                 </div>
+                <br /><br /><br /><br /><br /><br />
+<Footer/>               
             </div>
 
-            <div className="news">
-                <h1>News</h1>
-            </div>
+            
             
         </div>
     );
