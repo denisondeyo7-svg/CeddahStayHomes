@@ -11,34 +11,36 @@ function Testimonials() {
     return (
         <div className="Testimonials-container">
             <br /><br /><br /><br />
-            <h1>Testim<span className="den">onials</span></h1>
+            <div className="testimonial-container">
+                <h1>Testim<span className="den">onials</span></h1>
 
-            <div className="testimonials-wrapper"><br />
-                <div className="explore">
-                    <h2>People Who Trust Us</h2>
-                    <button>Explore Testimonials <i className='fas fa-arrow-right'></i></button>
-                </div>
+                <div className="testimonials-wrapper"><br />
+                    <div className="explore">
+                        <h2>People Who Trust Us</h2>
+                        <button>Explore Testimonials <i className='fas fa-arrow-right'></i></button>
+                    </div>
 
-                <div className="testimonial-card-container">
-                    {Testimonies.map((testimony)=>(
-                        <div className="testimonial-card"key={testimony.number}>
-                            <div className="details">
-                                <small className="name">{testimony.names}</small>
-                                <p className="position">{testimony.proffession}</p>
+                    <div className="testimonial-card-container">
+                        {Testimonies.map((testimony)=>(
+                            <div className="testimonial-card"key={testimony.number}>
+                                <div className="details">
+                                    <small className="name">{testimony.names}</small>
+                                    <p className="position">{testimony.proffession}</p>
+                                </div>
+
+                                <div className="message">
+                                    <small>{testimony.message}</small>
+                                </div>
+
+                                <div className="image">
+                                    <img src={TestimonialImg} alt="Testimonial image " />
+                                </div>
                             </div>
-
-                            <div className="message">
-                                <small>{testimony.message}</small>
-                            </div>
-
-                            <div className="image">
-                                <img src={TestimonialImg} alt="Testimonial image " />
-                            </div>
-                        </div>
-                    ))}
+                        ))}
 
 
-                    
+                        
+                    </div>
                 </div>
             </div>
         </div>

@@ -1,4 +1,5 @@
 body{
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
   margin: 0;
   width: 100%;
   height: 100vh;
@@ -9,12 +10,13 @@ body{
 html{
   scroll-behavior: smooth;
 }
+
+
 header{
-  background: #fff;
-  box-shadow: 0 0 5px #555;
   position: fixed;
-  top: 0;
   width: 100%;
+  background: #fff;
+  box-shadow:  0 0 10px #999;
   z-index: 1000;
   padding: 10px;
   display: flex;
@@ -22,7 +24,6 @@ header{
   justify-content: center;
   z-index: 1000;
   
-
 }
 
 .brandname span{
@@ -30,32 +31,18 @@ header{
 }
 
 .header-content{
-  padding: 5px;
-  max-width: 90%;
-  width: 100%;
+  padding: 10px;
+  width: 95%;
   display: flex;
   align-items: center;
   justify-content: space-between;
 }
 
-
-.header-content .logo{
-
-  height: auto;
-  width:  5rem;
-  background: #1C1305;
-
-  overflow: hidden;
-}
-
-.header-content .logo img{
+.header-content .logo h2{
+  cursor: pointer;
+  color: #123b66;
   
-  height: 100%;
-  width:  100%;
-  object-fit: cover;
 }
-
-
 
 .header-content .links{
   display: flex;
@@ -71,40 +58,39 @@ button{
   padding: 10px;
   font-size: 17px;
   font-weight: 550;
-  color: #333;
+  color: #123b66;
   transition: .3s ease;
   cursor: pointer;
 }
 
 .header-content .links a:hover{
-  background: #1C1305;
-  color: #fad694;
+  background: #123b66;
+  color: #fff;
 }
 .menubtn {
   display: none !important;
-  padding: 12px;
-  width: 2rem;
+  padding: 10px;
   font-size: 22px;
-  background: #1C1305;
-  color: #fad694;
-  border: 1px solid transparent;
+  background: transparent;
+  color: #181C24;
+  border: none;
   transition: .3s ease;
 }
 
 .menubtn:hover{
-  border: 1px solid #1C1305;
   background: transparent;
-  color: #222;
+  color: #123b66;
 
 
 }
 
 .menu{
+  padding: 15px;
   display: none !important;
   position: fixed;
   top: 5.5rem;
-  right: 0;
-  width: 100% ;
+  right:22px;
+  width: auto;
   height: auto;
   background: #fff;
   display: flex;
@@ -161,21 +147,33 @@ button{
   margin: 3px;
 }
 .home{
-  
   width: 100%;
   display: flex;
   flex-direction: column;
   align-items: center;
-  text-align: center;
+  justify-content: center;
+  height: auto;
+  
 }
 
+.home-content{
+  position: relative;
+  top: 3rem;
+  width: 90%;
+  display: flex;
+  height: auto;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
 .home-image{
   position: relative;
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 100%;
-  height: 100vh;
+  width: 500px;
+  height: 500px;
+  border-radius: 8px;
   overflow: hidden;
   
 }
@@ -193,28 +191,55 @@ button{
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  position: absolute;
-  width: 100%;
-  height: 100%;
-  background: linear-gradient(180deg,#d8b0712d, #1a191948);
+  width: 600px;
+ 
+ 
+  
 }
-.animate,
-.developer,
-.heros-headlines{
-  color: #fff;
+
+.content-elements{
+  display: flex;
+  gap: 12px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 90%;
+}
+
+.content-elements p{
+  width: 100%;
+  color: #000;
+}
+.animate{
+  color: #123b66;
   width: 90%;
   animation: fade 1s ease ;
   animation-delay: 1.2s;
 }
 
+.developer{
+  padding: 22px;
+  color: #123b66;
+  width: 100%;
+}
 
-.heros-headlines1{
-  color: #fff;
-  width: 90%;
-  word-spacing: 12px;
+.developer a{
+  font-size: 18px;
+  color: #00f;
+}
+.tagline{
+  width: 100%;
+  color: #181C24;
+
+}
+
+.brand{
+  width: 100%;
+  color: #123b66;
   animation: fade 1s ease ;
   animation-delay: .5s;
 }
+
 
 
 @keyframes fade {
@@ -239,52 +264,72 @@ button{
 .buttons{
   display: flex;
   align-items: center;
-  justify-content: center;
   gap: 22px;
-  width: 90%;
+  width: 100%;
 
 }
 
 #togglemenu{
   text-decoration: none;
 }
-#getstarted{
-  padding: 15px;
-  width: 10rem;
-  background: #fad694;
-  color: #333;
-  border: 1px solid #fad694;
+
+#book{
+  width: 8rem;
+  padding: 14px;
+  background: #123b66;
+  color: #fff;
+  border: 1px solid #123b66;
   font-size: 17px;
+  border-radius: 8px;
+  text-decoration: none;
+  text-align: center;
+}
+#explore{
+  width: 12rem;
+  padding: 15px;
+  background: #123b66;
+  color: #fff;
+  border: 1px solid #123b66;
+  font-size: 17px;
+  border-radius: 8px;
   text-decoration: none;
   transition: .3s ease;
+  text-align: center;
 }
 
-#getstarted:hover{
-  background: #e4e1e125;
-  color: #fff;
+#explore:hover{
+  border: 1px solid #123b66;
+  background: transparent;
+  color: #123b66;
 }
 #contact{
   text-decoration: none;
   padding: 15px;
-  width: 10rem;
-  background: #1C1305;
-  color: #fff;
-  border: 1px solid #fff;
+  background: transparent;
+  color: #123b66;
+  border: 1px solid #123b;
+  border-radius: 8px;
   font-size: 17px;
   transition: .3s ease;
+  text-align: center;
 }
 
 #contact:hover{
-  background: #e9e7e744;
+  background: #123b66;
   color: #fff;
 }
+#explore i,
+#contact i{
+  padding:0 10px;
+}
+
 
 .chat{
   position: fixed;
   right: 22px;
   bottom: 25px;
   box-shadow:  0 0 2px  #222;
-  background: #fad694;
+  background: #123b66;
   border-radius: 20px;
   height: 2.5rem;
   width: 2.5rem;
@@ -299,7 +344,7 @@ button{
 
 .chat i{
   font-size: 22px;
-  color: #000;
+  color: #dedede;
 }
 
 .chat-box{
@@ -341,7 +386,7 @@ button{
 
 
 .den{
-  color: #704C12;
+  color: #123b66;
   font-family: serif;
   text-decoration: underline;
   font-style: italic;
@@ -357,7 +402,8 @@ button{
   height: auto;
   background: whitesmoke;
 }
-
+.faqs,
+.contact,
 .about{
   position: relative;
   display: flex;
@@ -366,7 +412,7 @@ button{
   width: 100%;
   height: auto;
   background: whitesmoke;
-  border-top: 5px solid goldenrod;
+  border-top: 5px solid #123b66;
   border-top-right-radius: 20px;
   border-top-left-radius: 20px;
 }
@@ -374,8 +420,12 @@ button{
 .Testimonials-container h1,
 .about h1{
   color: #000;
+  align-self: flex-start;
 }
 
+.about-content{
+  width: 90%;
+}
 .about-content-wrapper{
   position: relative;
   width: 100%;
@@ -396,28 +446,22 @@ button{
 .card-wrapper{
   display: flex;
   flex-wrap: wrap;
+  justify-content: space-between;
   gap: 22px;
   height: auto;
-  width: 90%;
+  width: 100%;
 }
 .about-card{
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: 22px;
   padding: 15px;
-  width: 23rem;
+  width: 500px;
   height: auto;
   flex-grow: 1;
-  border-radius: 8px;
-  border-top: 5px solid #1C1305;
-  box-shadow:  0 0 5px #999;
-  background: #f4f4f4;
-  transition: .3s ease;
+  
 }
 
-.about-card:hover{
-  transform: translateY(-4px);
-}
 
 .title-wrapper{
   display: flex;
@@ -425,24 +469,67 @@ button{
   align-items: center;
 }
 
-.title-wrapper i{
-  color: rgba(0, 0, 0, 0.849);
-  background: #99999941;
-  padding: 10px;
-  border-radius: 10px;
-  border: 1px solid #555;
-  font-size: 22px;
+.title-wrapper h2{
+  font-size: 30px;
+  line-height: 100%;
 }
 .about-card p{
   color: #555;
 }
 
+.features{
+  width: 90%;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.reasons{
+  flex-grow: 1;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 22px;
+ 
+}
+
+.reasons:hover{
+  background: #123b6644;
+}
+
+.reasons i{
+  color: #123b66;
+  font-size: 33px;
+}
+
+.reasons p{
+  color: #000;
+  font-weight: bold;
+ 
+}
+.about-image{
+  width: 500px;
+  height: 500px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.about-image img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
 .Testimonials-container{
   position: relative;
-  background: #F3DAB3;
+  background: #f8f6f3;
   border-top-left-radius: 20px;
   border-top-right-radius: 20px;
-  border-top: 5px solid goldenrod;
+  border-top: 5px solid #123b66;
 }
 
 .testimonials-wrapper{
@@ -450,7 +537,7 @@ button{
   flex-direction: column;
   gap: 12px;
   align-items: center;
-  width: 90%;
+  width: 100%;
 }
 
 .explore{
@@ -462,18 +549,23 @@ button{
 }
 
 #Explore{
-  padding: 15px;
-  background: #333;
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  background: #123b66;
   color: #fff;
-  border-radius: 5px;
-  border: 1px solid #333;
+  border-radius: 10px;
+  border: 1px solid #123b66;
   font-size: 16px;
   transition: .3s ease;
 }
 
+#Explore i{
+  margin: 12px;
+}
 #Explore:hover{
   background: transparent;
-  color: #333
+  color: #333;
 }
 .explore button{
   padding: 15px;
@@ -495,6 +587,12 @@ button{
   align-self: flex-start;
 }
 
+.testimonial-container{
+  width: 90%;
+  display: flex;
+  flex-direction: column;
+
+}
 
 
 .testimonial-card-container{
@@ -583,32 +681,48 @@ button{
 }
 
 .opinion{
-  background: #0000002f;
   padding: 10px;
-  color: #704C12 !important;
+  color: #123b66 !important;
 }
 .faqs h2{
   color: #000;
 }
 
+
 .contact-wrapper{
   display: flex;
-  width: 90%;
+  width: 100%;
   flex-wrap: wrap;
   gap: 22px;
   justify-content: space-between;
 }
 
 .contact-card1{
+  padding: 10px;
+  background: #fff;
+  box-shadow: 0 0 5px #999999d7;
   width: 500px;
   flex-grow: 1;
   display: flex;
   flex-direction: column;
   gap: 12px;
+  border-radius: 8px;
 }
 
-.contact-card1 h1{
-  line-height: 110%;
+.contact-card1 h2{
+  color: #000;
+  
+}
+
+.contact-container{
+  width: 90%;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.contact-container p{
+  color: #000;
 }
 
 .contact-card1 .channels{
@@ -620,7 +734,7 @@ button{
 
 .contact-card1 .channels a{
   padding: 10px;
-  background: #33333333;
+  
   color: #333;
 }
 .contact-card1 i{
@@ -678,9 +792,9 @@ border: 1px solid #007bff;
 #sendmessagebtn{
   padding: 10px;
   border: none;
-  background: #704C12;
+  background: #123b66;
   border-radius: 8px;
-  width: 50%;
+  width: 97%;
   color: #fff;
 }
 
@@ -989,7 +1103,7 @@ form .input label{
   border-radius: 8px;
   background: #fff;
   justify-content: space-between;
-  border-top: 3px solid #704C12;
+  border-top: 4px solid #123b66;
 }
 .topbar{
   width: 100%;
@@ -1026,22 +1140,29 @@ form .input label{
 }
 
 .rooms{
+
   display: flex;
+  gap: 22px;
+  align-items: center;
   width: 100%;
   flex-direction: column;
 
   
 }
 
+.rooms-content{
+  width: 90%;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+.rooms h1{
+  color: #000;
+}
 .h2{
   color: #000;
 }
 
-.rooms .den{
-  display: flex;
-  align-self: flex-start;
-  margin-left: 12rem;
-}
 
 .nav{
   display: flex;
@@ -1136,7 +1257,7 @@ form .input label{
 }
 
 .authority-cards{
-  border-top: 5px solid #1C1305;
+  border-top: 5px solid #123b66;
   padding: 15px;
   background: #fff;
   box-shadow: 0 0 10px #999;
@@ -1185,6 +1306,7 @@ form .input label{
 }
 
 .rooms{
+  background-color: rgb(238, 234, 234);
   position: relative;
   top: 3rem;
   width: 100%;
@@ -1202,17 +1324,19 @@ form .input label{
 
 
 .rooms-wrapper{
-  display: flex;
-  flex-wrap: wrap;
   gap: 22px;
-  width: 90%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  width: 100%;
 
 }
 
 .room-img{
   flex-grow: 1;
-  height: 22rem;
-  width: 22rem;
+  width: 500px;
+  height: 500px;
   border-radius: 10px;
   overflow: hidden;
   border: 1px solid #999;
@@ -1235,16 +1359,12 @@ form .input label{
   padding: 10px;
 }
 
-.index-rooms-container h1{
-
-  color: #1C1305;
-  line-height: 110%;
-}
 
 .index-rooms-container h2{
 
-  color: #1C1305;
+  color: #000;
   line-height: 110%;
+  font-size: 30px;
 }
 .index-rooms-container p{
   color: #333;
@@ -1380,7 +1500,7 @@ footer{
   gap: 22px;
   align-items: center;
   justify-content: center;
-  background: #1a2e38;
+  background: #181C24;
   position: relative;
   top: auto;
 }
@@ -1389,8 +1509,8 @@ footer small{
   color: #a7a2a2;
 }
 .mainfooter{
-  display: grid;
-  grid-template-columns: repeat(3,1fr);
+  display: flex;
+  flex-wrap: wrap;
   max-width: 90%;
   width: 100%;
   padding: 10px;
@@ -1400,60 +1520,111 @@ footer small{
 
 
 .footer-links{
-  max-width: 70%;
+  width: 15rem;
+  padding: 10px;
   display: flex;
   flex-direction: column;
   flex-grow: 1;
-}
-
-.footer-links h2{
-  color: goldenrod;
+  gap: 9px;
   
 }
 
-.footerlogo{
-  width: 14rem;
-  height: 14rem;
-  overflow: hidden;
+
+.footer-links h2{
+  color: #dedede;
+  
 }
 
-.footerlogo img{
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
+.footer-links p,
+.footer-links a{
+  color: #c2bebe;
+  text-decoration: none;
 }
+
+.socials i:hover,
+.footer-links a:hover{
+  color: goldenrod;
+}
+.socials{
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px;
+}
+
+.socials i{
+  color: #dedede;
+  font-size: 20px;
+}
+.footer-links span{
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.footer-links span i{
+  height: 13px;
+  width: 13px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  color: #333;
+  background: #dedede;
+  border-radius: 50%;
+  padding: 10px;
+}
+
 .subfooter{
   padding: 10px;
-  border-top: 1px solid #a7a2a2;
+  border-top: 1px solid #818181;
   color: #d8d5d5;
   width: 90%;
-  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
 }
 
-
+.subfooter small{
+  padding: 10px;
+}
 @media screen and  (max-width:360px) {
+  
+  .brand{
+    font-size: 30px;
+  }
+
+  .content-elements p{
+    font-size: 15px;
+  }
   .buttons{
+    padding: 10px;
     display: flex;
     flex-direction: column;
     width: 90%;
     
-
   }
-  #getstarted{
-    padding: 15px;
-    width: 17rem !important;
-    
+  .about-image,
+  .room-img,
+  .home-image{
+    height: 250px !important;
   }
-  #contact{
-    padding: 15px;
-    width: 15rem !important;
+  .title-wrapper h2{
+    font-size: 25px;
   }
 
-  .buttons button{
-    width: 100% !important;
-    flex-grow: 1;
+  .index-rooms-container h2{
+    font-size: 22px;
+  }
+  .rooms h1,
+  .about h1{
+    text-align: center;
   }
 
+  .p{
+    font-size: 16px;
+   line-break: anywhere;
+  }
   .contact-card2{
     width: 300px !important;
     
@@ -1477,6 +1648,20 @@ footer small{
   }
 }
 @media screen and  (max-width:768px) {
+  .buttons{
+    flex-direction: column;
+    width: 100%;
+    
+  }
+  #contact,
+  #explore{
+    width: 100%;
+  }
+  .home-image,
+  .room-img,
+  .about-image{
+    height: 300px;
+}
   .rooms-card{
     height: 22rem;
     width: 100%;

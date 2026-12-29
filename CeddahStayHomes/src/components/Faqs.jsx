@@ -47,8 +47,9 @@ function Faqs() {
     ]
     return (
         <div className="faqs">
+             <br />
             <h2>Frequently Asked <span className="den">Questions</span></h2>
-            
+            <br />
             <div className="faqs-container">
                 {questions.map((query) => (
                     <div className="faqs-card" key={query.no}>
@@ -70,7 +71,7 @@ function Faqs() {
                     </div>
                 ))}
             </div>
-            <br />
+            <br /><br />
         </div>
     );
 }

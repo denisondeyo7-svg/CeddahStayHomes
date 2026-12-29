@@ -1,31 +1,34 @@
 import { useState } from "react";
 import {Link} from 'react-router-dom'
-import logo from '../assets/logo.png'
+
 function Navbar() {
 
     const[Open ,SetOpen]=useState(false);
+    
     return (
         <header>
             <div className="header-content">
                 <a href="/"id="togglemenu">
                     <div className="logo">
                         
-                        <img src={logo} alt="Ceddah Stay Homes logo" />
+                        <h2>Ceddah Stay Homes</h2>
                         
                     </div>
                 </a>
                 <div className="links">
                     <a href="#home">Home</a>
-                    <a href="#about">About</a>
+                    <a href="#about">About us</a>
                     <a href="#Testimonials">Testimonials</a>
                     <a href="#Contact">Contact</a>
-                    <Link to='/Login'>Tenants</Link>
+                    <Link to='/Login'>Portal <i className="fas fa-arrow-right"></i></Link>
+
+                    <button id="book">Book a room</button>
                 </div>
-                <div className="menubtn">
+                <button className="menubtn">
                     <i className={Open ? "fas fa-xmark":"fas fa-bars"} onClick={()=>SetOpen(!Open)}></i>
 
                     
-                </div>
+                </button>
                 
 
             </div>
