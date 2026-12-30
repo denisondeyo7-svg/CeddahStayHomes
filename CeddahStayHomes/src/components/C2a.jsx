@@ -5,7 +5,7 @@ function C2a() {
     return (
         <>
             <div className="chat"onClick={()=>setopen(!open)}>
-               <i className='fas fa-message'></i>
+               <i className='fas fa-comment-dots'></i>
                 
                 {open &&(
                 <div className="chat-box">
@@ -20,7 +20,7 @@ function C2a() {
                     </div>
 
                     <div className="channel">
-                        <i className="fas fa-arrow-right"></i>
+                        <i className="fas fa-comments"></i>
                         <a href="sms:+254727145442">Send SMS</a>
                     </div>
 

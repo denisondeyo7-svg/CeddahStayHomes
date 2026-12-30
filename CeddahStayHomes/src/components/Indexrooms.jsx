@@ -1,5 +1,5 @@
 import room_image from '../assets/rooms.webp'
-
+import { Link } from 'react-router-dom';
 function Indexrooms() {
     return (
         <div className="rooms">
@@ -18,7 +18,7 @@ function Indexrooms() {
                         <br />
                         <p>Explore our comfortable , well - maintained rooms designed to give you the peace , convinience and comfort you derserve. </p>
                         <br />
-                        <button id="Explore">View Our Rooms <i className="fas fa-arrow-right"></i></button>
+                        <Link to="/Rooms"id="Explore">View Rooms <i className="fas fa-arrow-right"></i></Link>
                         
                     </div>
                     

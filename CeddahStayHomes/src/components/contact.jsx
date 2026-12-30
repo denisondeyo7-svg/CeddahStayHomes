@@ -8,6 +8,7 @@ function Contactdetails() {
 <br /> 
 
                 <p>Have questions about room availability , rates , or booking a visit ? Reach out to our team anytime: </p>
+                <br />
                 <div className="contact-wrapper">
                     <div className="contact-card1">
                         <h2>Contact Details :</h2>
@@ -16,7 +17,7 @@ function Contactdetails() {
                             <a href=""><i className="fab fa-whatsapp"></i>Whatsapp</a>
                             <a href=""><i className="fab fa-facebook"></i>Facebook</a>
                             <a href=""><i className="fab fa-x-twitter"></i>Twitter</a>
-                            <a href="sms:+254726534460"><i className="fas fa-message"></i>Send sms</a>
+                            <a href="sms:+254726534460"><i className="fas fa-comment-sms"></i>Send sms</a>
                             <a href="sms:+254726534460"><i className="fas fa-phone"></i>Call</a>
                             
                         </div>

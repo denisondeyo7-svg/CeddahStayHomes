@@ -3,6 +3,7 @@ import './App.css'
 import IndexPage from './IndexPage'
 import Indexrooms from './components/Indexrooms'
 import About from './About'
+import AboutPage from './AboutPage'
 import Testimonies from './Testimonies'
 import Faqs from './components/Faqs'
 import Contact from './Contact'
@@ -47,10 +48,20 @@ function App(){
           </>
         }
         />
+        <Route path='/About' element={
 
+          <>
+            
+            
+            <AboutPage/>
+            <Footer/>
+          </>
+        }/>
+        
         <Route path='/Contact' element={
 
           <>
+            
             <Contactpage/>
             <Footer/>
           </>

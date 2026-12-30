@@ -35,18 +35,18 @@ export default function ScrollToTopButton() {
             position: 'fixed',
             bottom: '40px',
             left: '40px',
-            padding: '10px 15px',
+            padding: '16px 15px',
             fontSize: '16px',
-            backgroundColor: '#fad694',
-            color: '#000',
-            border: '1px solid #000',
+            backgroundColor: '#123b66',
+            color: '#dedede',
+            border: '1px solid #123b66',
             borderRadius: '5px',
             cursor: 'pointer',
             boxShadow: '0 4px 6px rgba(0,0,0,0.1)',
             zIndex: 1000
           }}
         >
-          <i className='fas fa-arrow-up'></i> Scroll to Top
+          <i className='fas fa-arrow-up'></i>Back to Top
         </button>
       )}
     </div>

@@ -16,13 +16,13 @@ function Navbar() {
                     </div>
                 </a>
                 <div className="links">
-                    <a href="#home">Home</a>
-                    <a href="#about">About us</a>
+                    <Link to="/">Home</Link>
+                    <Link to="/About">About us</Link>
                     <a href="#Testimonials">Testimonials</a>
                     <a href="#Contact">Contact</a>
-                    <Link to='/Login'>Portal <i className="fas fa-arrow-right"></i></Link>
+                    <Link to='/Login'>Portal <i className="fa-solid fa-arrow-right-to-bracket"></i></Link>
 
-                    <button id="book">Book a room</button>
+                    <Link to="/Rooms"id="book">Book a room</Link>
                 </div>
                 <button className="menubtn">
                     <i className={Open ? "fas fa-xmark":"fas fa-bars"} onClick={()=>SetOpen(!Open)}></i>
@@ -36,12 +36,15 @@ function Navbar() {
             {Open &&(
                 <div className="menu">
                     <i className="fas fa-xmark" onClick={()=>SetOpen(false)}></i>
-                    <a href="#home" onClick={()=>SetOpen(false)}><i className="fas fa-house"></i>Home</a>
-                    <a href="#about" onClick={()=>SetOpen(false)}><i className="fa-regular fa-question-circle"></i>About</a>
-                    <a href="#Testimonials" onClick={()=>SetOpen(false)}><i className="fas fa-users"></i>Testimonials</a>
+                    <Link to="/" onClick={()=>SetOpen(false)}><i className="fas fa-house"></i>Home</Link>
+                    <Link to="/About" onClick={()=>SetOpen(false)}><i className="fa-regular fa-question-circle"></i>About</Link>
+                    <a href="#Testimonials" onClick={()=>SetOpen(false)}><i className="fa-solid fa-quote-left"></i>Testimonials</a>
                     <a href="#Contact" onClick={()=>SetOpen(false)}><i className="fas fa-phone"></i>Contact</a>
-                    <br />
-                    <Link to="/Dashboard"id="login"><i className="fas fa-users"></i>  Tenant's Page</Link>
+                    
+                        <Link to="/Dashboard"><i className="fa-solid fa-arrow-right-to-bracket"></i>  Portal</Link>
+                    <div className="actions">
+                        <Link to="/Rooms"><i className="fa-solid fa-user"></i> Book a room</Link>
+                    </div>
                     <br />
                 </div>
             )}
