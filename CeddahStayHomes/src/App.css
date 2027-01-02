@@ -15,10 +15,9 @@ html{
 header{
   position: fixed;
   width: 100%;
+  box-shadow:1px 0 5px #b9b9b9;
   background: #fff;
-  box-shadow:  0 0 10px #999;
   z-index: 1000;
-  padding: 10px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -38,34 +37,49 @@ header{
   justify-content: space-between;
 }
 
-.header-content .logo h2{
+.header-content .logo {
   cursor: pointer;
-  color: #123b66;
+  height: auto;
+  width: 5rem;
+  overflow: hidden;
+
   
 }
+
+.header-content .logo img{
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+
+
 
 .header-content .links{
   display: flex;
   gap: 22px;
+  align-items: center;
   
 }
 
+a,
 button{
+  border-radius: 20px;
   cursor: pointer;
 }
 
 .header-content .links a{
+  text-decoration: none;
   padding: 10px;
   font-size: 17px;
   font-weight: 550;
-  color: #123b66;
+  color: #333;
   transition: .3s ease;
   cursor: pointer;
 }
 
 .header-content .links a:hover{
-  background: #123b66;
-  color: #fff;
+ color: #f70;
+
 }
 .menubtn {
   display: none !important;
@@ -79,7 +93,7 @@ button{
 
 .menubtn:hover{
   background: transparent;
-  color: #123b66;
+  color: #f19245;
 
 
 }
@@ -98,39 +112,41 @@ button{
 }
 
 .menu .fa-xmark{
-
   padding: 10px ;
   margin: 5px;
   border-radius: 6px;
-  border: 1px solid #123b66;
+  border: 1px solid transparent;
+  background: #f70;
   display: flex;
   align-items: center;
   justify-content: center;
   align-self: flex-start;
-  color: #333;
+  color: #dedede;
   font-size: 22px;
+  transition: .3s ease-in;
 }
 
 
 .menu .fa-xmark:hover{
-  background: #704C12;
+  box-shadow: inset 0 70px #181C24;
   color: #fff;
+  border: 1px solid #181C24;
 }
 .menu a{
-  font-size: 20px;
+  font-size: 18px;
   display: flex;
   align-items: center;
   text-decoration: none;
   padding: 10px ;
-  color: #123b66;
+  color: #333;
   display: flex;
   align-self: flex-start;
   margin: 22px;
 }
 
 .menu a:hover{
-  background: #123b66;
-  color: #fff;
+
+  color: #f70;
 }
 
 .menu a i{
@@ -150,7 +166,7 @@ button{
   padding: 15px;
   font-size: 18px;
   width: 100%;
-  background: #123b66;
+  background: #f70;
   border: none;
   display: flex;
   align-items: center;
@@ -159,7 +175,13 @@ button{
   justify-content: center;
   border-radius: 5px;
   color: #fff;
+  transition: .3s ease-in;
 
+}
+
+.actions a:hover{
+  box-shadow: inset 0 70px #181C24;
+  color: #dedede;
 }
 .home{
   width: 100%;
@@ -173,23 +195,19 @@ button{
 
 .home-content{
   position: relative;
-  top: 3rem;
-  width: 90%;
+  width: 100%;
   display: flex;
   height: auto;
   align-items: center;
-  flex-wrap: wrap;
   justify-content: space-between;
 }
 .home-image{
-  
   position: relative;
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 500px;
-  height: 500px;
-  border-radius: 8px;
+  width:100%;
+  height:100vh;
   overflow: hidden;
   
 }
@@ -201,16 +219,14 @@ button{
 
 }
 
-
 .content{
+  position: absolute;
   display: flex;
-  flex-direction: column;
   align-items: center;
   justify-content: center;
-  width: 600px;
- 
- 
-  
+  background: #0a0a0a96;
+  width:100%;
+  height:100%;
 }
 
 .content-elements{
@@ -219,15 +235,17 @@ button{
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  width: 90%;
+  width: 80%;
+  text-align: center;
+
 }
 
 .content-elements p{
   width: 100%;
-  color: #000;
+  color: #dddd;
 }
 .animate{
-  color: #123b66;
+  color: #f19245;
   width: 90%;
   animation: fade 1s ease ;
   animation-delay: 1.2s;
@@ -235,23 +253,22 @@ button{
 
 .developer{
   padding: 22px;
-  color: #123b66;
+  color: #dedede;
   width: 100%;
+  font-style: italic;
 }
 
 .developer a{
   font-size: 18px;
-  color: #00f;
-}
-.tagline{
-  width: 100%;
-  color: #181C24;
-
+  color: #f70;
+  font-weight: 550;
 }
 
 .brand{
   width: 100%;
-  color: #123b66;
+  color: #dedede;
+  font-style: italic;
+  font-family: serif;
   animation: fade 1s ease ;
   animation-delay: .5s;
 }
@@ -282,6 +299,7 @@ button{
   align-items: center;
   gap: 22px;
   width: 100%;
+  justify-content: center;
 
 }
 
@@ -292,47 +310,61 @@ button{
 #book{
   width: 8rem;
   padding: 14px;
-  background: #123b66;
+  background: #f70;
   color: #fff;
-  border: 1px solid #123b66;
+  border: 1px solid #f70;
   font-size: 17px;
-  border-radius: 8px;
   text-decoration: none;
+  transition: .3s ease-in;
   text-align: center;
 }
-#explore{
-  width: 12rem;
-  padding: 15px;
-  background: #123b66;
+
+#book:hover{
+  box-shadow:  inset 0  70px  #181C24;
   color: #fff;
-  border: 1px solid #123b66;
-  font-size: 17px;
-  border-radius: 8px;
+  border: 1px solid  #181C24;
+}
+#explore{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 12rem;
+  padding: 20px;
+  background: #f70;
+  color: #fff;
+  border: 1px solid transparent;
+  font-size: 18px;
   text-decoration: none;
-  transition: .3s ease;
+  transition: .3s ease-in;
   text-align: center;
 }
 
 #explore:hover{
-  border: 1px solid #123b66;
-  background: transparent;
-  color: #123b66;
+  border: 1px solid #dedede;
+  color: #000;
+  box-shadow:inset 0 70px #dedede;
+
 }
+
 #contact{
   text-decoration: none;
-  padding: 15px;
-  background: transparent;
-  color: #123b66;
-  border: 1px solid #123b;
-  border-radius: 8px;
-  font-size: 17px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: #fff;
+  color: #000;
+  border: 1px solid #fff;
+  font-size: 18px;
   transition: .3s ease;
   text-align: center;
 }
 
 #contact:hover{
-  background: #123b66;
+  background: #dedede1e;
   color: #fff;
+
+  
 }
 #explore i,
 #contact i{
@@ -345,7 +377,7 @@ button{
   right: 22px;
   bottom: 25px;
   box-shadow:  0 0 2px  #222;
-  background: #123b66;
+  background: #f70;
   border-radius: 20px;
   height: 2.5rem;
   width: 2.5rem;
@@ -373,10 +405,24 @@ button{
   width: 13rem;
   display: flex;
   gap: 12px;
+  border-radius: 10px;
+  border-top: 5px solid #f19245;
   flex-direction: column;
   align-items: self-start;
+  box-shadow:  0 0 5px #555;
 }
 
+.chat-box .fa-x{
+  height: 20px;
+  width: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  color: #fff;
+  border-radius: 50%;
+  background: #f70;
+}
 .channel{
   width: 90%;
   background: #33333342;
@@ -402,7 +448,7 @@ button{
 
 
 .den{
-  color: #123b66;
+  color: #f70;
   font-family: serif;
   text-decoration: underline;
   font-style: italic;
@@ -418,6 +464,8 @@ button{
   height: auto;
   background: whitesmoke;
 }
+.gallery,
+.rooms,
 .faqs,
 .contact,
 .about{
@@ -428,7 +476,7 @@ button{
   width: 100%;
   height: auto;
   background: whitesmoke;
-  border-top: 5px solid #123b66;
+  border-top: 5px solid #f19245;
   border-top-right-radius: 20px;
   border-top-left-radius: 20px;
 }
@@ -490,6 +538,7 @@ button{
   width: 500px;
   height: auto;
   flex-grow: 1;
+ 
   
 }
 
@@ -509,7 +558,7 @@ button{
 }
 
 .features{
-  width: 90%;
+  width: 100%;
   display: flex;
   gap: 10px;
   flex-wrap: wrap;
@@ -524,15 +573,15 @@ button{
   flex-direction: column;
   align-items: center;
   gap: 22px;
- 
+  transition: .3s ease-in;
 }
 
 .reasons:hover{
-  background: #123b6644;
+  box-shadow:inset 0 70px #f1924544;
 }
 
 .reasons i{
-  color: #123b66;
+  color: #f19245;
   font-size: 33px;
 }
 
@@ -575,7 +624,7 @@ button{
   background: #f8f6f3;
   border-top-left-radius: 20px;
   border-top-right-radius: 20px;
-  border-top: 5px solid #123b66;
+  border-top: 5px solid #f19245;
 }
 
 .testimonials-wrapper{
@@ -595,41 +644,31 @@ button{
 }
 
 #Explore{
-  width: 10rem;
+  width: 12rem;
   text-decoration: none;
   display: flex;
   align-items: center;
   justify-content: center;
   padding: 10px;
-  background: #123b66;
+  background: #f70;
   color: #fff;
-  border-radius: 10px;
-  border: 1px solid #123b66;
-  font-size: 16px;
-  transition: .3s ease;
+
+  border: 1px solid #f70;
+  font-size: 18px;
+  transition: .3s ease-in;
+  
 }
 
 #Explore i{
   margin: 12px;
 }
 #Explore:hover{
-  background: transparent;
-  color: #333;
-}
-.explore button{
-  padding: 15px;
-  background: #123b66;
+  box-shadow:  inset 0  70px  #181C24;
   color: #fff;
-  border-radius: 5px;
-  border: 1px solid #123b66;
-  font-size: 16px;
-  transition: .3s ease;
+  border: 1px solid  #181C24;
 }
 
-.explore button:hover{
-  background: transparent;
-  color: #333;
-}
+
 .testimonials-wrapper h2{
   color: #000;
   display: flex;
@@ -647,12 +686,13 @@ button{
 .testimonial-card-container{
   width: 100%;
   display: flex;
-  overflow-x:auto;
   align-items: center;
-  justify-content: center;
+  flex-wrap: wrap;
 }
 
 .testimonial-card{
+  border-bottom: 5px solid #f19245 !important;
+  border: 1px solid #f19245;
   display: flex;
   flex-direction: column;
   gap: 12px;
@@ -664,14 +704,9 @@ button{
   background: #fff;
   flex-grow: 1;
   box-shadow:  0 0 10px #999;
-  animation: scroll 12s linear infinite;
+  
 }
 
-
-@keyframes scroll {
-  from{transform: translateX(0%);}
-  to{transform: translateX(-100%);}
-}
 .details .name{
   color: #333;
   font-weight: 550
@@ -700,6 +735,75 @@ button{
   object-fit: cover;
 }
 
+.gallery{
+  position: relative;
+  top: 3rem;
+  width: 100%;
+  display: flex;
+  gap: 33px;
+  flex-direction: column;
+  align-items: center;
+}
+
+
+.gallery h1{
+  color: #000;
+}
+
+.gallery-container{
+  width: 90%;
+  display: flex;
+  gap: 12px;
+  flex-direction: column;
+  
+}
+
+.gallery-images{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px;
+  align-items: center;
+}
+
+.gallery-card{
+  width: 300px;
+  flex-grow: 1;
+ 
+}
+
+.gallery-image{
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+  width: 100%;
+  height: 350px;
+  box-shadow: 0 0 5px #999;
+  overflow: hidden;
+}
+
+.gallery-image img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: .3s ease;
+}
+
+.gallery-image img:hover{
+  scale: 1.02;
+  z-index: 1000;
+  
+}
+.description{
+  border-bottom: 5px solid #f19245;
+  padding: 15px 10px;
+  box-shadow: 0 0 5px #999;
+  border-bottom-left-radius: 15px;
+  border-bottom-right-radius: 15px;
+}
+
+.description p{
+  padding: 5px;
+  color: #444;
+}
 .faqs{
   position: relative;
   top: 3rem;
@@ -726,12 +830,13 @@ button{
 }
 
 .faqs-card p{
+  
   color: #333;
 }
 
 .opinion{
   padding: 10px;
-  color: #123b66 !important;
+  color: #f19245 !important;
 }
 .faqs h2{
   color: #000;
@@ -782,18 +887,29 @@ button{
 }
 
 .contact-card1 .channels a{
+  display: flex;
+  align-items: center;
+  gap: 12px;
   padding: 10px;
   text-decoration: none;
-  color: #123b66;
+  color: #181C24;
 }
 
 
 .contact-card1 i{
-  color: #123b66;
+  height: 22px;
+  width: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f19245;
+  border-radius: 50%;
   font-size: 22px;
+  color: #fff;
+  padding: 10px
 }
 .channels a i{
-  margin: 10px;
+  margin: 5px;
 }
 .contact-card2{
   flex-grow: 1;
@@ -838,21 +954,27 @@ transition: .3s ease;
 
 .contact-card2 form #message:focus,
 .contact-card2 form input:focus{
-border: 1px solid #007bff;
-
+border: 1px solid #f70;
 }
 
 #sendmessagebtn{
-  padding: 10px;
+  padding: 14px;
+  font-size: 18px;
   border: none;
-  background: #123b66;
+  background: #f70;
   border-radius: 8px;
   width: 97%;
   color: #fff;
+  transition: .3s ease-in;
+}
+
+#sendmessagebtn:hover{
+  box-shadow:inset 0 70px  #181C24;
 }
 
 
 .form{
+  position: relative;
   display: flex;
   flex-wrap: wrap;
   width: 100%;
@@ -861,6 +983,7 @@ border: 1px solid #007bff;
 
 
 .form-image{
+  position: relative;
   flex-grow: 1;
   width: 500px;
   height: 100vh;
@@ -872,6 +995,19 @@ border: 1px solid #007bff;
   object-fit: cover;
 }
 
+.dev{
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  color: #dedede;
+  display: flex;
+  flex-direction: column;
+  align-items: center;     
+  justify-content: center; 
+  background: rgba(0, 0, 0, 0.4); 
+}
 .form-wrapper{
   display: flex;
   flex-direction: column;
@@ -900,7 +1036,7 @@ form{
 }
 
 form h2{
-  text-align: center;
+
   color: #1C1305;
 }
 
@@ -929,8 +1065,7 @@ form .input label{
 }
 
 .input input:focus{
-  border: 1px solid #007bff;
-}
+  border: 1px solid #f70;}
 
 .input input:focus + label,
 .input input:valid + label{
@@ -946,23 +1081,25 @@ form .input label{
 }
 
 .form-links a{
-  color: #00f;
+  color: #123b66;
+  font-size: 22px;
 }
 
 #loginbtn{
+  padding: 14px;
+  font-size: 18px;
   border: none;
-  border-radius: 5px;
-  padding: 15px;
-  background: /*#704C12*/#123b66;
-  color: #fff;
+  background: #f70;
+  border-radius: 8px;
   width: 95%;
+  color: #fff;
+  transition: .3s ease-in;
 }
 
-.main{
-  height: 100%;
-  display: flex;
-  align-items: center;
+#loginbtn:hover{
+  box-shadow:inset 0 70px  #181C24;
 }
+
 .profile{
   
   width: 100%;
@@ -1002,130 +1139,6 @@ form .input label{
   font-size: 16px;
   border-radius: 8px;
 }
-.feed{
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  width: 100%;
-  height: auto;
-}
-
-.top{
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  position: fixed;
-  top: 0;
-  height: 3rem;
-  width: inherit;
-  background: #ffff;
-  box-shadow: 0 0 4px #888;
-  z-index: 1000;
-}
-
-.account-avatar{
-  padding: 10px;
-  border-radius: 50%;
-  background: #0000003f;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  height: 2rem;
-  width: 2rem;
-
-}
-
-.account-avatar i{
-  
-  font-size: 20px;
-  color: #333;
-}
-
-
-
-.feed-content{
-  position: relative;
-  top: 3rem;
-  display: flex;
-  align-items: center;
-  flex-direction: column;
-  justify-content: center;
-  width: 100%;
-  height: auto;
- 
-}
-
-
-.feed-content-container{
-  width: 100%;
-  position: relative;
-  display: flex;
-  align-items: center;
-  flex-direction: column;
-  justify-content: center;
-}
-
-
-.welcome-card{
-  border-left: 5px solid  #007bff;
-  display: flex;
-  flex-direction: column;
-  padding: 15px;
-  background: #fff;
-
-  box-shadow: 0 0 5px #999;
-  width: 90%;
-  gap: 12px
-
-}
-.welcome-card p,
-.welcome-card h2{
-  color: #333;
-}
-.welcome h1{
-  line-height: 100%;
-  color: #333;
-}
-
-
-.sliders{
-  position: relative;
-  top: 1rem;
-  width: 90%;
-  height: 500px;
-  border-radius: 6px;
-  overflow: hidden;
-}
-
-.sliders img{
-  position: absolute;
-  width: 100%;
-  height: 100%;
-  opacity: 0;
-  object-fit: cover;
-  animation: fade2reveal 12s linear infinite;
-}
-.sliders img:nth-child(1){
-  animation-delay: 0s;
-}
-.sliders img:nth-child(2){
-  animation-delay: 4s;
-}
-
-.sliders img:nth-child(3){
-  animation-delay: 8s;
-}
-@keyframes fade2reveal{
-  0%{opacity: 0;}
-  6.667%{opacity: 1;}
-  33.333%{opacity: 1;}
-  40%{opacity: 0;}
-  0%{opacity: 0;}
-}
-
-
-
 .stats{
   position: relative;
   top: 2rem;
@@ -1151,12 +1164,12 @@ form .input label{
   gap: 15px;
   flex-grow: 1;
   padding: 15px;
-  width: 5rem;
+  width: 10rem;
   box-shadow:  0 0 5px #999;
   border-radius: 8px;
   background: #fff;
   justify-content: space-between;
-  border-top: 4px solid #123b66;
+  border-top: 4px solid #f19245;
 }
 .topbar{
   width: 100%;
@@ -1166,8 +1179,15 @@ form .input label{
 }
 
 .topbar i{
+  height: 22px;
+  width: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f19245;
+  border-radius: 50%;
   font-size: 22px;
-  color: #123b66;
+  color: #fff;
   padding: 10px;
 }
 
@@ -1194,7 +1214,7 @@ form .input label{
 }
 
 .rooms{
-
+  
   display: flex;
   gap: 22px;
   align-items: center;
@@ -1311,7 +1331,7 @@ form .input label{
 }
 
 .authority-cards{
-  border-top: 5px solid #123b66;
+  border-top: 5px solid #f19245;
   padding: 15px;
   background: #fff;
   box-shadow: 0 0 10px #999;
@@ -1393,7 +1413,7 @@ form .input label{
   height: 500px;
   border-radius: 10px;
   overflow: hidden;
-  border: 1px solid #999;
+  box-shadow: 1px 0 5px #999;
 }
 
 .room-img img{
@@ -1428,76 +1448,58 @@ form .input label{
 }
 
 
-
-
-.rent{
-  position: relative;
-  top: 3rem;
+.notfound{
   width: 100%;
+  background: #dedede;
   display: flex;
   flex-direction: column;
-
+  height: 100vh;
   align-items: center;
+  justify-content: center;
 }
 
-.rent-wrapper{
-  width: 90%;
-  display: flex;
-  flex-direction: column;
-  border-radius: 10px;
-  padding: 10px;
-  background: #704C12;
-}
-
-.rent h2{
-  color: #000;
-}
-.rent-wrapper h1{
-  color: #fff;
-  line-height: 110%;
-}
-
-.pay{
-  padding: 10px;
-  width: 90%;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 22px;
-}
-
-.rent-logo{
-  width: auto;
-  height: 7rem;
-  border-radius: 8px;
-  overflow: hidden;
-
-}
-
-.rent-logo img{
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-
-
-}
-
-.steps{
-  display: block;
-}
-
-.steps li{
-  color: #c5c2c2;
-}
-
-#paybtn{
-  padding: 10px;
+.notfoundpage{
+  box-shadow:  0 0 10px #555;
   background: #fff;
-  color: #000;
-  border: none;
-  border-radius: 8px;
-  font-size: 16px;
+  text-align: center;
+  padding: 10px;
+  width: 80%;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
 }
 
+.notfoundpage h1{
+  line-height: 110%;
+  color: #181C24;
+}
+
+.notfoundpage p{
+  line-height: 110%;
+  color: #181C24;
+}
+.notfoundpage small{
+  line-height: 110%;
+  color: #181C24;
+  padding: 10px;
+}
+.notfoundpage a{
+  
+  color: #123b66;
+}
+.not-found-image{
+  padding: 10px;
+  height: 8rem;
+  width: auto;
+  overflow: hidden;
+}
+
+.not-found-image img{
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
 .news-component{
   width: 100%;
   display: flex;
@@ -1562,6 +1564,8 @@ footer{
 footer small{
   color: #a7a2a2;
 }
+
+
 .mainfooter{
   display: flex;
   flex-wrap: wrap;
@@ -1572,6 +1576,21 @@ footer small{
   
 }
 
+.footer-content .logo {
+  padding: 10px ;
+  cursor: pointer;
+  height: auto;
+  width: 6rem;
+  overflow: hidden;
+
+  
+}
+
+.footer-content .logo img{
+  height: 100%;
+  width: inherit;
+  object-fit: cover;
+}
 
 .footer-links{
   width: 15rem;
@@ -1597,7 +1616,7 @@ footer small{
 
 .socials i:hover,
 .footer-links a:hover{
-  color: goldenrod;
+  color: #f19245;
 }
 .socials{
   display: flex;
@@ -1608,7 +1627,7 @@ footer small{
 
 .socials i{
   color: #dedede;
-  font-size: 20px;
+  font-size: 18px;
 }
 .footer-links span{
   display: flex;
@@ -1622,7 +1641,7 @@ footer small{
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 20px;
+  font-size: 18px;
   color: #333;
   background: #dedede;
   border-radius: 50%;
@@ -1659,8 +1678,7 @@ footer small{
     
   }
   .about-image,
-  .room-img,
-  .home-image{
+  .room-img{
 
     
     height: 250px !important;
@@ -1675,9 +1693,13 @@ footer small{
   .index-rooms-container h2{
     font-size: 22px;
   }
+
+  .contact-container h1,
+  .gallery h1,
+  .testimonial-container h1,
   .rooms h1,
   .about h1{
-    text-align: center;
+    text-align: center !important;
   }
 
   .p{
@@ -1716,7 +1738,7 @@ footer small{
   #explore{
     width: 100%;
   }
-  .home-image,
+ 
   .room-img,
   .about-image{
     
@@ -1731,22 +1753,6 @@ footer small{
   }
   .rooms-card{
     height: 22rem;
-    width: 100%;
-  }
-
-  .feed-content{
-    top: -1rem;
-  }
-  .main{
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    
-
-  }
-  
-  
-  .feed{
     width: 100%;
   }
 
@@ -1772,7 +1778,7 @@ footer small{
 }
 
 @media screen and  (max-width:1200px){
-  .home-image,
+  
   .room-img,
   .about-image{
     flex-grow: 1 !important;

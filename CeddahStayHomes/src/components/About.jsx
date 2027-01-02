@@ -26,7 +26,7 @@ function AboutComponent() {
                                <div className="features">
                                     <div className="reasons">
                                     <i className='fas fa-lock'></i>
-                                    <p>27/7</p>
+                                    <p>27/7 Security</p>
                                 </div>
 
                                 <div className="reasons">
@@ -39,7 +39,7 @@ function AboutComponent() {
                                     <p>Reliable Water</p>
                                 </div>
                                </div>
-                                <Link to="/About" id='explore'>Explore more <i className='fas fa-arrow-right'></i></Link>
+                                <Link to="/About" id='Explore'>Explore more <i className='fas fa-arrow-right'></i></Link>
                             </div>
                         ))}
 

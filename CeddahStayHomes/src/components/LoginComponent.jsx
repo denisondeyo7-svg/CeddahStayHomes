@@ -4,11 +4,16 @@ function LoginComponent() {
     return (
         <div className="form">
             <div className="form-image">
-                <img src={formimg} alt="form image" />
+                <img src={formimg} alt="Image - Ceddah Students Home" />
+
+                <div className="dev">
+                    <h2>Ceddah Students Home</h2>
+                    <h2>Developed By Denis</h2>
+                </div>
             </div>
 
             <div className="form-wrapper">
-                 <h1>Ceddah Stay Homes</h1>
+                
                 <form action="">
                     <br />
                     <h2>Tenant Login <i className='fa-regular fa-user'></i></h2>

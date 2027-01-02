@@ -6,6 +6,7 @@ function Indexrooms() {
         
 <br />
             <div className="rooms-content">
+                <br />
                     <h1>Our <span className='den'>Rooms</span></h1>
                     <br />
                 <div className="rooms-wrapper">

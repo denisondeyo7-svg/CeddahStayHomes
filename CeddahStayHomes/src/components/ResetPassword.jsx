@@ -6,14 +6,18 @@ function ResetPassword() {
  
         <div className="form">
             <div className="form-image">
-                <img src={formimg} alt="form image" />
+                <img src={formimg} alt="Image - Ceddah Students Home" />
+                <div className="dev">
+                    <h2>Ceddah Students Home</h2>
+                    <h2>Developed By Denis</h2>
+                </div>
             </div>
 
             <div className="form-wrapper">
-                 <h1>Ceddah Stay Homes</h1>
+                
                 <form action="">
                     <br />
-                    <h2>Password Reset <i className='fas fa-gear'></i></h2>
+                    <h2>Password Reset </h2>
 
                     <div className="input">
                         <input type="email"name='email'id='email'required />

@@ -8,7 +8,8 @@ function C2a() {
                <i className='fas fa-comment-dots'></i>
                 
                 {open &&(
-                <div className="chat-box">
+                    <div className="chat-box">
+                    <i className='fas fa-x'onClick={()=>setopen(false)} title='Close'></i>
                     <div className="channel">
                         <i className="fab fa-whatsapp"></i>
                         <a href="http://wa.me/254727145442"target='_blank'>Whatsapp</a>

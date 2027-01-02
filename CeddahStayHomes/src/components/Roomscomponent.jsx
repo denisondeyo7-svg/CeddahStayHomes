@@ -1,5 +1,5 @@
 import roomimg from '../assets/rooms.webp'
-import FeedTop from '../components/FeedTop'
+
 import Footer from '../Footer.jsx'
 function Roomscomponent() {
 
@@ -144,7 +144,7 @@ function Roomscomponent() {
     return (
         <div className="rooms">
 
-            <FeedTop/>
+    
 
             <br />
             <h1 className='animate'>Rooms</h1>

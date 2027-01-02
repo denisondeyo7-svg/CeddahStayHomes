@@ -1,0 +1,255 @@
+.main{
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  
+}
+
+.main-container{
+    display: flex;
+    width: 100% ;
+    display: flex;
+    
+}
+
+.main-content{
+    
+    width: 90%;
+    display: flex;
+    gap: 12px;
+    flex-direction: column;
+    
+}
+.elements{
+    width: 90%;
+    padding: 10px;
+}
+.main-content h2{
+    color: #123b66;
+}
+aside{
+    width: 15rem;
+    position: relative;
+}
+
+.sidebar{
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    width: 100%;
+    background: #181c24;
+    
+}
+
+
+.sidebar a{
+    padding: 10px 20px;
+    text-decoration: none;
+    color: #dedede;
+    font-size: 18px;
+}
+
+       
+#closemenu{
+    display: flex;
+    align-self: flex-end;
+    padding: 12px;
+    background: transparent;
+    border: none;
+}
+
+#closemenu i{
+    color: #dedede;
+    font-size:25px;
+
+}
+
+.welcome{
+    display: flex;
+    align-items: center;
+    width: 100%;
+   
+}
+
+.welcome-content{
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 90%;
+}
+.welcome-box{
+    height: 60px;
+    box-shadow: 0 0 5px #999;
+    background: #fff;
+    width: 100%;
+}
+
+.welcome-box p{
+    font-weight: 550;
+    padding: 10px;
+    color: #181c24;
+}
+
+.dp{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    
+}
+.dp h2{
+    color: #dedede;
+    background: #181c24;
+    height: 42px;
+    width: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+}
+
+.dp a{
+    text-decoration: underline;
+    color: teal;
+}
+
+.tenant-detail{
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    width: 100%;
+    flex-wrap: wrap;
+
+}
+
+.tenant-details{
+    display: flex;
+    
+    width: 90%;
+    flex-wrap: wrap;
+    gap: 12px;
+    
+
+}
+.box{
+    flex-grow: 1;
+    padding: 15px;
+    box-shadow:  0 0 10px #999;
+    border-radius: 5px;
+    border-left: 4px solid #007bff;
+    width: 300px;
+
+}
+
+.box p{
+    color: #474747;
+}
+
+.top{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.status{
+    padding: 10px;
+    border-radius: 30px;
+    background: #007bff;
+    letter-spacing: 1px;
+    color: #dedede !important;
+    
+}
+
+.box-detail small{
+    color: #333;
+    display: flex;
+    font-weight: 550;
+    flex-direction: column;
+}
+
+
+.rent{
+  position: relative;
+  top: 1rem;
+  width: 90%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: #123b66;
+  border-radius: 10px;
+}
+
+.rent-wrapper{
+  width: 90%;
+  display: flex;
+  flex-direction: column;
+ 
+}
+
+.rent h2{
+  color: #000;
+}
+.rent-wrapper h1{
+  color: #fff;
+  line-height: 90%;
+}
+
+.pay{
+  padding: 10px;
+  width: 90%;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.rent-logo{
+  width: auto;
+  height: 5rem;
+  border-radius: 8px;
+  overflow: hidden;
+
+}
+
+.rent-logo img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+
+
+}
+
+.steps{
+  display: block;
+}
+
+.steps li{
+  color: #c5c2c2;
+}
+
+#paybtn{
+  padding: 10px;
+  background: #fff;
+  color: #000;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+
+
+
+
+
+
+
+
+
+
+@media screen and  (max-width:768px) {
+    .rent-wrapper h1{
+        font-size: 25px;
+        letter-spacing: 1px;
+    }
+}

@@ -1,4 +1,4 @@
-
+import logoimage from './assets/ceddahlogo.webp'
 function Footer() {
     return (
         <footer>
@@ -8,6 +8,16 @@ function Footer() {
                     <div className="footer-logo">
                         
                         <h2>Ceddah Stay Homes</h2>
+                        <div className="footer-content">
+                            <a href="/"id="togglemenu">
+                                <div className="logo">
+                                    
+                                    <img src={logoimage} alt="Ceddah Students Home logo" />
+                                    
+                                </div>
+                            </a>
+                        </div>
+
                         <p>Where comfort meets community, and students feel right at home.</p>
                         
                         <div className="socials">

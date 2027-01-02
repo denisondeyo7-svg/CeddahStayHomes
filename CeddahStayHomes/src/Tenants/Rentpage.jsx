@@ -1,11 +1,10 @@
 import mpesa from '../assets/mpesalogo.png'
-import FeedTop from '../components/FeedTop';
 import Footer from '../Footer';
 
 function Rentpage() {
     return (
         <div className="rent">
-            <FeedTop/>
+           
             <br /><br />
 
             <h2 className='animate'>Rent <span className='den'> & Payments</span></h2>

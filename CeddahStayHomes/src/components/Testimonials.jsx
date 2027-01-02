@@ -1,12 +1,11 @@
+import { Link } from 'react-router-dom';
 import TestimonialImg from '../assets/morning.jpg'
 function Testimonials() {
 
     const Testimonies=[
         {number:"1",names:"John Doe",proffession:"CEO" ,message:"Lorem ipsum dolor sit amet, consectetur adipisicing elit. Neque, laboriosam eaque."},
         {number:"2",names:"John Doe",proffession:"DOCTOR" ,message:"Lorem ipsum dolor sit amet, consectetur adipisicing elit. Neque, laboriosam eaque."},
-        {number:"3",names:"John Doe",proffession:"LECTURER" ,message:"Lorem ipsum dolor sit amet, consectetur adipisicing elit. Neque, laboriosam eaque."},
-        {number:"4",names:"John Doe",proffession:"STUDENT" ,message:"Lorem ipsum dolor sit amet, consectetur adipisicing elit. Neque, laboriosam eaque."},
-        {number:"5",names:"John Doe",proffession:"WORKER" ,message:"Lorem ipsum dolor sit amet, consectetur adipisicing elit. Neque, laboriosam eaque."},
+        
     ]
     return (
         <div className="Testimonials-container">
@@ -16,8 +15,8 @@ function Testimonials() {
 
                 <div className="testimonials-wrapper"><br />
                     <div className="explore">
-                        <h2>People Who Trust Us</h2>
-                        <button>Explore Testimonials <i className='fas fa-arrow-right'></i></button>
+                        <h2>What People Say</h2>
+                        
                     </div>
 
                     <div className="testimonial-card-container">
@@ -42,6 +41,8 @@ function Testimonials() {
                         
                     </div>
                 </div>
+                <br /><br />
+                    <Link  to="/Testimonials"id='Explore'>Explore More <i className='fas fa-arrow-right'></i></Link>
             </div>
         </div>
     );
